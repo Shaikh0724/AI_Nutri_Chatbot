@@ -1,0 +1,13 @@
+# Python environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# API Keys and Secrets
+.env
+
+# Vector Database (Local memory)
+chroma_db_wellness/
+
+# Streamlit logs
+.streamlit/
